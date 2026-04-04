@@ -1,0 +1,55 @@
+{
+    "name": "03-ghulam30-a-quiz-app-cli_project",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "03-ghulam30-a-quiz-app-cli_project": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Ghulam Nasir"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "03-ghulam30-a-quiz-app-cli_project@1.0.0",
+    "_nodeVersion": "20.10.0",
+    "_npmVersion": "10.2.3",
+    "dist": {
+        "integrity": "sha512-minQqfPkEBGtiCoXvvNdT3LhT8Tpjdx+N34bgjp1qor0EXX6ZsfPUWi2KZbEd2MOY8j0SpgaBiGmZmClpfFZWA==",
+        "shasum": "1ddf28bec59540d0d92fe8817ed6d8579c4daebe",
+        "tarball": "https://registry.npmjs.org/03-ghulam30-a-quiz-app-cli_project/-/03-ghulam30-a-quiz-app-cli_project-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 17244,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIGZ4LFjl7nw5fz4J47ZqLSYEAMDvXo/Vxz7P8qzFxDmuAiBnIEixzhAhQlFgSVpJUWwrbvLcOT5y/cnD7IeGVw1C7A=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ghulam_nasir",
+        "email": "ghulamnasir30@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ghulam_nasir",
+            "email": "ghulamnasir30@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-ghulam30-a-quiz-app-cli_project_1.0.0_1716758609341_0.4306775645467098"
+    },
+    "_hasShrinkwrap": false
+}

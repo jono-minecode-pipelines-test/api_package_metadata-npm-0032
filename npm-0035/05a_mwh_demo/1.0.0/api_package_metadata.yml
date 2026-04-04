@@ -1,0 +1,52 @@
+{
+    "name": "05a_mwh_demo",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "bin": {
+        "serve": "index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "commander": "^6.2.0",
+        "inquirer": "^7.3.3"
+    },
+    "_id": "05a_mwh_demo@1.0.0",
+    "_nodeVersion": "14.4.0",
+    "_npmVersion": "6.14.5",
+    "dist": {
+        "integrity": "sha512-7/cMSGvERNyDWjMcMMrr7x/BUIrD33FV31dF4dLLK5CGcs513GCV9qPzy0VS8j6K/jchOItXcbjvEy5/805KsQ==",
+        "shasum": "0e2a3b54852ced4965562090a1bc69dea7df8495",
+        "tarball": "https://registry.npmjs.org/05a_mwh_demo/-/05a_mwh_demo-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1729,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfsd9lCRA9TVsSAnZWagAADRkP/RHHDjPxif1JLBdtIQZG\nRXhYTf/cnM029sqp9BgA0+6a+Vaa/qswUQknNP8MnORlziaK/X1wxPB886iv\nkvg0yCLWt6h9Hv6WnudmuDGi4HVULaz09cGGbESZyTp3K+mcT3RH4mOTxnVK\nq5mVtBmrmFHoqwe4w4glwugCOpbFqt3pVKj7WO8EIGUs9B40vyqg991PEgTg\nPEOe4G5k2eFd2kmWjF1YpdeGw7Ekop3maijY8aLeead/6kfsgEzshVJ/fe/A\n5W8+mhQwvaLi5YDn1IuIu2bTf4MdD7pEboSgh4d5BYbJWk5sroaXZm8ll1wa\nQ6WSZDqaGVq5kA3p5vaDQmSwPC7922rImZQFsH93EVrpoJRwVB+lb2S06Klw\n0UjqRVvkIobg52aw91YELRQNRRbM3CfLluicmEqZwETZLsJNgtiNkao4bz+e\ndRokm6fvni+LngefHKFFc2MffuA0qibNTh8V8EVyYg7f8jfdmJEeUw3/8pc/\nm6NiXrCyvYztvKYYZ2HdnMepPGAymy8TydAyGZVsM04G51WfxTpYlyYpr7WE\naqshKB8wBxnBh0DO40jjsJ6PLRzmtDGbhGdBzPi2e+3wE1Ddr08mMqPLi7Td\now4UuU1pK98vAoClQLH8Ea2tjmNEzd3WlAisCUx+x4zot1UfKAGw8URzE8u8\nNZNw\r\n=ALer\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEuWjy8nQE0JlNsU1AIRYPW2bNdT+EiAGaueR090g060AiBRMKUqgHYGx4zpYrtfivyOqffQ2vXIeAkR7+JXLKcTgg=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "m1827913511",
+        "email": "1827913511@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "m1827913511",
+            "email": "1827913511@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/05a_mwh_demo_1.0.0_1605492580878_0.38031276937924674"
+    },
+    "_hasShrinkwrap": false
+}

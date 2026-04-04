@@ -1,0 +1,48 @@
+{
+    "name": "02-thirtpart",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "02-thirtpart@1.0.0",
+    "_nodeVersion": "14.15.4",
+    "_npmVersion": "6.14.10",
+    "dist": {
+        "integrity": "sha512-PjBrU3LeBQ25W+5e/Xp04Y2OfdmfuCZViJ/+ddFDZoYLpbZYecq74ByWQXxkLkfxAch345L6u6TOfy1o9dJvgw==",
+        "shasum": "a15a4d3145bded6e2339631ff8700b8b41504fbe",
+        "tarball": "https://registry.npmjs.org/02-thirtpart/-/02-thirtpart-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 559,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgm528CRA9TVsSAnZWagAAezgP/iuMLM4PdJoyoBnP5S3w\nhADDJ28r2TCB4ywnpnPgq3Z4IhQBfF9uNo8QPKcZn11Cssldqeow6XuuSeQ/\n88Kr8aTKYbWUmONlsY5THMXhWIOQgMqM0lX4q4FcxzGbHS605HRC87WEuqmt\n1p7Noaxt0cIdN5dl3fZNVg1vBX0gQEUseCyiRQNL+L7u0At47e8EI3j1YCF+\nFFyZ+bTyc8ozDKfm2hQgms2RIbhTRDteKObup5ihcDuyhMinJKsxjQAgwx+V\nhAMAgOjORFMxKkRv7TK75eS2DhjwABTxmAd0xD1LonekeHwt0D5mfrl83a6l\nXDlA4STCufhAVXbWJRnFG3S59otvE1jbPCdMTVFdZOiIVlODEexWoHASDDOk\nUi8b+RHvd0pnpCrQxM54168c92JJX20Ivkg7YP+xiB+wGqfq9+A5RGXB0yaM\nW5vV6BovyOZd5zkvr71/fRZuUSURD1Py0gWc8zKO7jxROYLJxmWjcCUFBzyy\nvZLLKrDoNoxRpQjWHiYlOuLwnSC6rVfrgUKC/rEk3FDPrzQN/GIe/NZyDAxS\nhj5Z16bzU0dFc33D0YCY4OYhNgQvSoeHLK1yP8pF50uMgtoOEg3MZYFv74+9\nYlRAJKriIBTpO9yMXC2+LWVZf4cQY+PMUK8iluEuCi3kda0CcS7z5yNCKya2\nIgnZ\r\n=21rH\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCmGycf809XfGLcLqOdAnAdcv1TKsBM+Nrz5AWuHGK+NQIgO8plMiVw9Bf+ZkqB4GpHQZ34M3qRhopECQex0lAGzaI="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "shidx",
+        "email": "3342165290@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "shidx",
+            "email": "3342165290@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02-thirtpart_1.0.0_1620811195464_0.3961974646064852"
+    },
+    "_hasShrinkwrap": false
+}

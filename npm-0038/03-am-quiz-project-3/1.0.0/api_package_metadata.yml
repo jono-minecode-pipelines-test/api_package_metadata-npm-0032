@@ -1,0 +1,55 @@
+{
+    "name": "03-am-quiz-project-3",
+    "version": "1.0.0",
+    "description": "this quiz cli project,which consists of mcqs questions having 10 marks of each question",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "03-am-quiz-project-3": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "am coding"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "03-am-quiz-project-3@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-SANlHRGhuAWRI3+9/QRSquQNOiK438sR1FujWm45pqXYCrPgHzZlhJmSSYb/pKwaCDF1BVzStcv5k+MFvjnbtg==",
+        "shasum": "f697b40637e341eaa593c2a88948b13fc2cb6357",
+        "tarball": "https://registry.npmjs.org/03-am-quiz-project-3/-/03-am-quiz-project-3-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 16481,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFwfmyOMBy7XdCTB/wSAbOlPXpnIpJHI0u8Q4sY7VKsJAiEAtDBowGjjA7Si1wQw1A3ZysbSp3lk0xbpE6cMiWquRqA="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "aqibmk",
+        "email": "aqibmehmood1847@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "aqibmk",
+            "email": "aqibmehmood1847@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/03-am-quiz-project-3_1.0.0_1716870529583_0.8881965081241092"
+    },
+    "_hasShrinkwrap": false
+}
