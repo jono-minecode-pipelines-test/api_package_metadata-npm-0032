@@ -1,0 +1,60 @@
+{
+    "name": "-25-chalk-atm-machine",
+    "version": "1.0.0",
+    "description": "This is ATM machine",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "-25-chalk-atm-machine": "index.js"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Aiman"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "-25-chalk-atm-machine": "1.0.0",
+        "inquirer": "^9.2.18"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "-25-chalk-atm-machine@1.0.0",
+    "gitHead": "179c7f5f0e455535f1fb0eb9d557e915344c76ee",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-5ufHPKzxB2K+zXLtNZBqim3r8Lfwih28y/u5Voyf77DvZFQW3kYsgvxXCiGthHTdym0MiLbAirp472B8tbzW5Q==",
+        "shasum": "dec5078bd4c7737392ce60a79ce492dffbdc5009",
+        "tarball": "https://registry.npmjs.org/-25-chalk-atm-machine/-/-25-chalk-atm-machine-1.0.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 20359,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDKW7TMHtiTNUwXCLtENlrt2e+XOVE6MJt20HbMFOe8zwIhANMNZBIBHnKTF1wQdCi7V5D3qPcU/q6cz/i29GTyq9Zp"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "aiman1812",
+        "email": "khalidiqbal1812@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "aiman1812",
+            "email": "khalidiqbal1812@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/-25-chalk-atm-machine_1.0.0_1713046428412_0.6438282055507794"
+    },
+    "_hasShrinkwrap": false
+}

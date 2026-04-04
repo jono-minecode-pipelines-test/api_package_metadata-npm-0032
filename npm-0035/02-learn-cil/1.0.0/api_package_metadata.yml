@@ -1,0 +1,68 @@
+{
+    "name": "02-learn-cil",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "bin": {
+        "zb": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "vue",
+        "CLI",
+        "component"
+    ],
+    "homepage": "https://github.com/zz2211508993/desktop-tutorial",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/zz2211508993/desktop-tutorial.git"
+    },
+    "author": {
+        "name": "coderwhy"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "commander": "^6.1.0",
+        "download-git-repo": "^3.0.2",
+        "ejs": "^3.1.5",
+        "open": "^7.3.0"
+    },
+    "bugs": {
+        "url": "https://github.com/zz2211508993/desktop-tutorial/issues"
+    },
+    "_id": "02-learn-cil@1.0.0",
+    "_nodeVersion": "18.2.0",
+    "_npmVersion": "8.9.0",
+    "dist": {
+        "integrity": "sha512-NgDa8QsmIS2gOcBwIeSK5b2hfLDw8YbOd4ydAj8hMnwBPvfpG/ujMUjOynu/5EexbR0Yx8e8a/nEoWEY0XLQpA==",
+        "shasum": "71748db1020474d8638420f718c23437df8a434e",
+        "tarball": "https://registry.npmjs.org/02-learn-cil/-/02-learn-cil-1.0.0.tgz",
+        "fileCount": 15,
+        "unpackedSize": 8469,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCICUzEKoYTdudGx6PYgqnmk0gnl9gjmskSVvSbPimqmcMAiEA6EfvLaXdR0PIsR7V847dJ3WmWA6RL0EJNe6mWQxasEA="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJimY6hACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmoyNQ//Z8v9T8/0uKEKm1UoXRgrq06CeVu6v0uB5CH3A4GiRGcHNXJ9\r\nHD4oNuAq6tmmWYb8iTb2crNj4yIQCE+/t5CLv15QW2sLrf+kTHip6Nsk1Q1x\r\nphD0LszPMJB2ss8i6lvp67KY+4mgOk/Sdntvio+G3iQC99WzeWP1ol9/fmdL\r\nNrmKFAlS+M31kiYG/uanZO9O8glaLObB6hBxd9Y2bF1jROal39OHc12PtHh/\r\nWXCEjM45kSGGu/T1hAqyozI1QJpkw+wWksEyGhmeZyuUNFddosvHrb46zjX5\r\ndYUe9gRgzJmBdOIeIPD4F6EUDLqFF8NikUP4zac88YOnQdBxDIEt6ono5Dg4\r\nheZpJsnwjLdiR+1T9k0LfCwwo5SW3Qj0fptWLH/x0A+me4St+N8eILfNJ3DF\r\nc6ulWDvYKArGoKReDzcWm3Leq7CInNo75z1KSMd7SxUF7ByAy4UzQVJ7L9oE\r\nenMDvPBMiXmXOGpnj7akK/vMgOy/BKlFwSLuCmKb/y95mXTupDmYPMZPt+AQ\r\niZ0u54brRzytbzo7x9Zcz/hZd2pb/+kM3a9a1GIfokz5lvNSZCs35d9+FS3S\r\nlTbsa4aJN02xAQQkFJxRdGMrNJtVrsucpuC+TuYiOmeW6aZUo7+lZVfVz+bu\r\nWh1KiB4kXl40NI0yX9+x9Vy9Ve48Wl0WUh0=\r\n=OuLA\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "zz2211508993",
+        "email": "1836781124@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "zz2211508993",
+            "email": "1836781124@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/02-learn-cil_1.0.0_1654230689147_0.6460795022881454"
+    },
+    "_hasShrinkwrap": false
+}

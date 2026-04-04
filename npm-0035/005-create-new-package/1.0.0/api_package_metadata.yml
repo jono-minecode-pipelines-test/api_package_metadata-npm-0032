@@ -1,0 +1,44 @@
+{
+    "name": "005-create-new-package",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "005-create-new-package@1.0.0",
+    "gitHead": "1bdd8cd8b35301003e9fd8808191119cd011c0ec",
+    "_nodeVersion": "16.15.0",
+    "_npmVersion": "9.8.0",
+    "dist": {
+        "integrity": "sha512-jZBm9MXOsX9I0FwYKQPnkJj68XOGy5dKahrj+1aQFrufsTC0E9i4PHa/qE/DCSfm3nrFyaOQjcwHAElIDGv0rQ==",
+        "shasum": "13f64cd052d1c6fb59db23bb38a588a0a3d12dd8",
+        "tarball": "https://registry.npmjs.org/005-create-new-package/-/005-create-new-package-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 305,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIGIy7eff0kAPRAtMmhk9m7uNY4746ZvZlFS3R2lcLLcqAiEA9FhPKlA3noIki7fALLxZQtgmLuGaYsE5wAih8PUMV9M="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ariuos",
+        "email": "arizamani@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ariuos",
+            "email": "arizamani@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/005-create-new-package_1.0.0_1688739844518_0.1417362145707315"
+    },
+    "_hasShrinkwrap": false
+}

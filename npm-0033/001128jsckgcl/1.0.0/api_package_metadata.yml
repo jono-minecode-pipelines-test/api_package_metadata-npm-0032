@@ -1,0 +1,47 @@
+{
+    "name": "001128jsckgcl",
+    "version": "1.0.0",
+    "description": "",
+    "main": "cccc.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "promise_fsm": "^1.0.0"
+    },
+    "_id": "001128jsckgcl@1.0.0",
+    "_nodeVersion": "14.15.0",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-zfI6FbyRmFC2QVOU5jS0Wb8q5vBn/vjswa77U0PxIyp0ggIwQH1AQCRXyeezHsLlUMbO2tJtiNCNCnFVXUvp3g==",
+        "shasum": "e2c8e10af1bc7e77a000bc448fbf9cd8e8ea8682",
+        "tarball": "https://registry.npmjs.org/001128jsckgcl/-/001128jsckgcl-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 261,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfsndUCRA9TVsSAnZWagAAmWgP/3+MBPnYI4K93j9ojmYQ\ns/Ak9nHfOv6A2bFellomBEEJEeafk3HCyRtoANFpKSCc1tCKdHCk8D1G/dIw\nMestNEjcgHGczTY4XSfahkqKL2LwuWe1xpTpApOYC6CSubq1v9j/R4by4hr9\naTdA05f96xJu/0QLzXe046Hfpz7DcaHEybJXOoBJRa4cwv7A/2pNrROa7+l8\nKieQvB7UDsIsUzLzEH4b2K84ang5xMjIexR1HK3RN8IjeHODf4ZOwqeMG/C5\nF9gEvUxveycyCwrhR6qYRzgQ22DHKvGSr/+X8uce98OHtNqK+fn+YbVsHwDC\nNBM8y/eDse1se+oep19lKKEHbPsM1WuXE3p3up2ysWkApok3P5zRzE9pfC5n\nkQJPTwXSMZ06186teLDHxSduqoumkXUdEBqcS1/FlLiJ3ZvREB1uoXgy3H4q\n5RhfN9/Av2vuVrVRRVPywkK14YGfCe67Wy/3i88p2ZNUKvTRULpT7nBAot9q\nr1BT6Vuk5IXVPyogzR/QzD9NrN4A/yrop8OQisIx6E71Mz/MFvaAK0Y9zL4r\nJa0cGdv/YMJ/yhccIdeH2KEDmNmksycZONx8PL5D+3F2kFljjleL6FGQxJfM\nGBZ859IjvIuMZt5umUn0EbjhCOgF79Gi50i4PEOjeGd47hUKygpJWUF4QZ5y\n1KSR\r\n=Nc2o\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDNvDPhb3PpPmxwrLSAY0kjRfwVxOBQo/EWrpH8MNWVKQIhAJPqV1cqXqYAf3QSto6IHx5j28yaXTNf8iae9Ji82vip"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "nichkuhun19910610",
+        "email": "562645487@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "nichkuhun19910610",
+            "email": "562645487@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/001128jsckgcl_1.0.0_1605531475821_0.982465491619068"
+    },
+    "_hasShrinkwrap": false
+}
