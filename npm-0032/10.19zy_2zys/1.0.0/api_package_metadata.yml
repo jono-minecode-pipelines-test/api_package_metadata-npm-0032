@@ -1,0 +1,45 @@
+{
+    "name": "10.19zy_2zys",
+    "version": "1.0.0",
+    "description": "",
+    "main": "app.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "10.19zy_2zys@1.0.0",
+    "_nodeVersion": "14.17.6",
+    "_npmVersion": "6.14.15",
+    "dist": {
+        "integrity": "sha512-tOxj1JKmMgdIDdgfjKMaUdTLH59GznSqgTqE3euXlLaYhS6QX8ekVANBPCXHu6SJ8M2EaWivnpIoqDoAkHiYBw==",
+        "shasum": "840444861823bcc71790d9cfcb9b40f22f240f6a",
+        "tarball": "https://registry.npmjs.org/10.19zy_2zys/-/10.19zy_2zys-1.0.0.tgz",
+        "fileCount": 7,
+        "unpackedSize": 1468,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhueOHCRA9TVsSAnZWagAAcNYP/i1h4+7EZnwSnR5n7WjN\nHNQ7xjbgsKT+Fpmgxcduyr1bIiN5u2qFSyVDJGHxDLQOdXztEmY1M4ptB5Gt\nY13p3dLu/n5eFrF2Ax0REJS0oGkUBcXvf9EYv4sStHVe97sspraEWqAdAHPf\nffqkwsm//mRBDQTRg+Dnb+GyEiIFCDBx4eZY46+94L8xXrTR1SP6oJ1ZHnUq\nO9VK5ERvDEzIo8vKabC37/dD4drpic8wQCZzdP67IHfGuMqdnj1rqIZxTOqv\nQjbeTQgllBm+CGcI0NPMax6HWlf4SjBxmbqKr3TROXowK9vxEuCkzSRKojRL\nIXFIQVfSUnDxzihcEcEFKuLZ+BTy18Avmd2Tgnj1JIaqQnVdG9kejC6z/xI/\nqQbRPivjeVurg3KBgZY4ke/T328ya2dV5bfnfvRL1SprpQZxcp50OUm5yb8m\n8dKOHYMZUEyhIMv7Dsu2hsjWp6GHhF1kII7pSE2pOFxac7Q5vKgLuhc1YuSt\nhcOERwItDCduQZyhWlQpB5DiVrdq7oI0x69RY4S4K465A/V7/gQSKVFYR/0f\n58sXtdcz/NWFioq8VceAwCKPsbJJYm7i3wZzILQr/xaZzezW/FESfrGXETmO\nAgX+Ws4WWy8qQEaA67z4Cl/gSuxyNYXFoQokF/M+0jQL8JuaAZzzb3TRIWmq\nSeU/\r\n=ORKf\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIGDUTExQbZHjR+FaYdJyZONZB4ciYMagCDz770UQwxvpAiAXWAipFiIUXhph+PngyJYPj3tojg7uFuAH9htVWv4BNA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "jiaoyike",
+        "email": "jyk052200@163.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "jiaoyike",
+            "email": "jyk052200@163.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10.19zy_2zys_1.0.0_1634648261283_0.46088942106399244"
+    },
+    "_hasShrinkwrap": false
+}

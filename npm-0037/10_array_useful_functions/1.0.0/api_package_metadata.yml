@@ -1,0 +1,55 @@
+{
+    "name": "10_array_useful_functions",
+    "version": "1.0.0",
+    "description": "A utility to perform 10 useful array functions",
+    "homepage": "https://github.com/PyhtonDeveloperNishu/10_Useful_Array_functions_in_package#readme",
+    "bugs": {
+        "url": "https://github.com/PyhtonDeveloperNishu/10_Useful_Array_functions_in_package/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/PyhtonDeveloperNishu/10_Useful_Array_functions_in_package.git"
+    },
+    "license": "ISC",
+    "author": {
+        "name": "Nishu Kumar"
+    },
+    "type": "commonjs",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "_id": "10_array_useful_functions@1.0.0",
+    "gitHead": "65616de6907d2e911a45ffcc82e6811123c50862",
+    "_nodeVersion": "22.13.1",
+    "_npmVersion": "11.2.0",
+    "dist": {
+        "integrity": "sha512-aF3/vlEXDPzAfZ6PPlX22cKisZm1hy9rBD33J18EhRjDqPnEOg2YSTUE7HAFAUd4cdnEjMYM626XAPBsOVcW4g==",
+        "shasum": "9adcd0be7d37ffec6233d200507a68ea37096559",
+        "tarball": "https://registry.npmjs.org/10_array_useful_functions/-/10_array_useful_functions-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 6185,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEYCIQDEKKsxnqYrA4sKfI/i1kH1M9yITzSsf/MMvGjpK6wpwgIhAPQCMryHrko9jhUsYDKlsCIsnP0xgEt8tKy8DeVuDeHP"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "nishukumar527",
+        "email": "nishukumar527@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "nishukumar527",
+            "email": "nishukumar527@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/10_array_useful_functions_1.0.0_1748388270043_0.6191347597581396"
+    },
+    "_hasShrinkwrap": false
+}

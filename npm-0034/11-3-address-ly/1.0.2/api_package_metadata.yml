@@ -1,0 +1,50 @@
+{
+    "name": "11-3-address-ly",
+    "version": "1.0.2",
+    "description": "//app.js const express=require('express'); const app=express(); const fs=require('fs');",
+    "main": "app.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "axios": "^0.21.0",
+        "express": "^4.17.1",
+        "mockjs": "^1.1.0"
+    },
+    "_id": "11-3-address-ly@1.0.2",
+    "_nodeVersion": "14.13.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-SO+UXltJsE+iwtTnOHIytSu2S8HqsB9azb3z5DP3N25oDf3LfSy1TmqLEnoVfdBZdBGnJMtAQxYUQBJI2BDd2g==",
+        "shasum": "5976dfcc331f709cd6970122386584c53096290f",
+        "tarball": "https://registry.npmjs.org/11-3-address-ly/-/11-3-address-ly-1.0.2.tgz",
+        "fileCount": 19,
+        "unpackedSize": 129114,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfoRjLCRA9TVsSAnZWagAAxg8QAJfGyFTkMrZE5yCwy1SV\nxiH08AlaYIQwEoV/ouMRGObny1To64C0dXNKHuIn5Np9s/GVU3ImR8MoyH5O\nvFqmzbCCedDQxkaCvU8Nd7AU64N+lQzGS9/PoaxXCknxKPf/ioW0eLbtTmS4\n+5yIFuGYDhyuVWNrG5YsdN8LiNvCkWYcUhEQMx2bdiq8S+Eudy3WLlXwflRZ\nhTxKW7wmEYOhJfkbuDEVRDxB+46LfLvO1ioXM3z+TM18LuXgOb2DdOOc3axK\nODUdI7vrx+ZblWMRNzcl16Y4d2RrcXFPbtR5TUyfff1EONOPd9b6cFvbEtfF\nNEGt9fZzuEXGPbBZ+AL4kSGO5ug9SJFqOWO9ndido9q9osVIeN62LoczFEaN\nI2BwT0/r78sCCvFRhzxBFTTbr1SgYUIRKIfJfStoMtzwg5QeX9TbpR/Bb9zO\nVDlnivC4vbTx7V8cwhLD0SjPUBsRbJMmGe1BCs/SKCaQM70Za5iNrQymcpJ8\nzyqYNu5uyTDZgj2syl67Nha2BOlS3aMSVOG9EO6ebHN0VMVAyRfp6GVN+O70\nroTVZ35EgPw5lRX9iUlB0slKC4Z+Ivye8Q0SXmWEWLwuClEnKxHY12RzpjP6\nQOjC5E3G5mBYMB02bWaLJX0RluwYF82Nz1mLnVtA9fcrVAD+2X/lP7hmyUQX\nn74n\r\n=Qrrj\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFpFfh9flU/RnlokWc4ebRE56qCdwTR1KfpKeB+japlCAiEAmZb3pm1NZwE/K7djMi85D0kbISZW0cW20WIsiKM6my4="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "lyssx",
+            "email": "185033685@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "lyssx",
+        "email": "185033685@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11-3-address-ly_1.0.2_1604393163142_0.4755676569439997"
+    },
+    "_hasShrinkwrap": false
+}
