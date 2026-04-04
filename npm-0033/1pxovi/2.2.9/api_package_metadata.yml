@@ -1,0 +1,45 @@
+{
+    "name": "1pxovi",
+    "version": "2.2.9",
+    "description": "1pxovi",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "richardrobinson976p"
+    },
+    "license": "ISC",
+    "_id": "1pxovi@2.2.9",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-cAuhocKOUC2qtqnt6dNeq3RTbScCF9u3Nb6iFV+CBnJ5vTO5KCLjpwJy5Yzzs0ohpE32gmDiPatnKEOz4V2vQA==",
+        "shasum": "5332c4f2ef7f3d8bb7abc5870063cac0516f0a83",
+        "tarball": "https://registry.npmjs.org/1pxovi/-/1pxovi-2.2.9.tgz",
+        "fileCount": 2,
+        "unpackedSize": 733,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIAolQQvNJo7koI5pPAIY9TbNOkH/Prr09AibqR4QV7xRAiEAzffYlWkFf0iNQx0H7o7TcaNGpa4kZPrbOWydhEwYBOI="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "richardrobinson976p",
+        "email": "richardrobinson976p@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "richardrobinson976p",
+            "email": "richardrobinson976p@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1pxovi_2.2.9_1683404053172_0.5036317785766793"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,53 @@
+{
+    "name": "16565qazwsxedc",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "dependencies": {
+        "commander": "^8.2.0",
+        "open": "^8.3.0"
+    },
+    "devDependencies": {},
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "bin": {
+        "anywhere_1": "index.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "16565qazwsxedc@1.0.0",
+    "_nodeVersion": "14.16.1",
+    "_npmVersion": "6.14.12",
+    "dist": {
+        "integrity": "sha512-FVjkVTI4kyD6zcPPy8R3x5rWS3/t8UlAb5m4xXy+Uk9MUBHuRIwCVlibRanT+b2zdmYzKu/sYeZ09w8NccrMKw==",
+        "shasum": "dfd99763255586724adfb047fc990176b04b5a43",
+        "tarball": "https://registry.npmjs.org/16565qazwsxedc/-/16565qazwsxedc-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 2104,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhueSHCRA9TVsSAnZWagAAxOQP/iv7TuNiIMWPsEF9ifJb\ntUAluRBMoe9b19mRbcVlYvujo3obR7yWKtmpYMbCvxomVExoshmcsKNd5IhY\n4bKEj9BNuGEylDryZUWUclj7T0JIxehL7/FM8kon6/CyJrM34JJVAB4HwLBZ\n3Vu90WAoOSKdHisvcm6111g48zba0/mJz2Ixfnd6B10fT1IKgwzJq4Y6OSW3\nOK0S/782pn0dZieJTopcSj5I143R+ZVgO3Y/JWJT9qWQwPqNY8SOzM/oc1gZ\nY/zSH/iDejzfk3L4SQWJSpWGkouQosZtyESQL6nlEMbHpRkbUeS2Pr9nMjb4\nj+KVunMrFRzwtlX3pv4uR3mg1i/88MOmrUO7a5/4Jskc1w68n2vTkc6I8LzL\nnGzOawtlAGt+lMFfaHgOxhuYMWGfVvXJ4+C4BvkFSJgfFdw7zN9uAfXB2Rsg\nGpXH2SunkNlq9/WJzXeTLG4yIcTcCcavjxTJWBDqQk4rV/EoNd3XUpWgvIGw\nKnEf2v0+sMfj9A2M+ODM2KCrOe+/XlqMyWQ5POh6VEi+GjSaSMJd7iHrzOkk\neI2QxBDdbtEgqpBXabLRJ4k4paUEPJ1dkjlmnkt5kJ+4r3YevQJXOEO+OfT4\nyl3k0Kixihtr6z9Gu2JlE0DdRcR0a/QzPKCUcfBE2S53oV20hxSxw8lFi/K/\nRQlA\r\n=bmNP\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIAceq+2rLpQGXRTqpioiMw1hstj0YwA7WMnsvTtBaondAiA41XFTCs6fI0etGuN7MNQs2ZHpPi5hLV4G42TtCmWQQQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "dongyeye",
+        "email": "2322280720@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "dongyeye",
+            "email": "2322280720@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/16565qazwsxedc_1.0.0_1634293897758_0.038458343784622206"
+    },
+    "_hasShrinkwrap": false
+}

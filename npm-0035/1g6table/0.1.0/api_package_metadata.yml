@@ -1,0 +1,78 @@
+{
+    "name": "1g6table",
+    "version": "0.1.0",
+    "private": false,
+    "main": "./src/index.js",
+    "dependencies": {
+        "@antv/g6": "^3.2.9",
+        "@testing-library/jest-dom": "^4.2.4",
+        "@testing-library/react": "^9.4.0",
+        "@testing-library/user-event": "^7.2.1",
+        "@types/jest": "^24.9.0",
+        "@types/node": "^13.1.8",
+        "@types/react": "^16.9.17",
+        "@types/react-dom": "^16.9.5",
+        "antd": "^3.26.7",
+        "react": "^16.12.0",
+        "react-dom": "^16.12.0",
+        "react-scripts": "3.3.0",
+        "typescript": "^3.7.5"
+    },
+    "scripts": {
+        "start": "react-scripts start",
+        "build": "react-scripts build",
+        "test": "react-scripts test",
+        "eject": "react-scripts eject"
+    },
+    "eslintConfig": {
+        "extends": "react-app"
+    },
+    "browserslist": {
+        "production": [
+            ">0.2%",
+            "not dead",
+            "not op_mini all"
+        ],
+        "development": [
+            "last 1 chrome version",
+            "last 1 firefox version",
+            "last 1 safari version"
+        ]
+    },
+    "devDependencies": {
+        "@types/lodash": "^4.14.149"
+    },
+    "_id": "1g6table@0.1.0",
+    "_nodeVersion": "12.13.0",
+    "_npmVersion": "6.13.7",
+    "dist": {
+        "integrity": "sha512-ncTVkwKjH3QHiEtEpLCMDO1roUORE4GqJQ4bZty/YW24IV4GR7HWGpl5D6Fp2Wh2E9Q+hmx95CEMe2w+e6MCew==",
+        "shasum": "a55409f8fe8031f184083a4ec6c1922687d35224",
+        "tarball": "https://registry.npmjs.org/1g6table/-/1g6table-0.1.0.tgz",
+        "fileCount": 81,
+        "unpackedSize": 194795,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJeN8pvCRA9TVsSAnZWagAA++YP/2/hd5uwc9GWMR2Q5lwW\nxBXzqA1VL1GlUKmnOdWPN3P0ZUBfEHtxCn36GfiBSSthvLbY0qcZtz/yjjOS\noJUPRfzc6j+nao0YMEbIcIf/pE4La1pynOjtKUvhTeKq0hzakao1HkNi46iE\n6NDT86XBz6L1FbirZlS4cqtsdsQFvL1YTuz4QU6/uwyGE9CxEB+QA1uUNfSo\n+h8JcfCiErC0WK5wZd6o4/NP3kvmLe5xYnaS/NdXL6Mx3va1FqOKgDWlg/h0\nPKjnfzi11usEd3Cx3P7l9kLj2dSnFzEcQnBOYygAuCGFKrv8cR3YZRItsvR7\nWivI8y8nayJzHq0vH1ABALSZO4jscnweQLZ+EcextrpgsfK+iE5zqKILEbEd\n57lcGL6EbJ88pPDqLA/zbD7tzWnW3YSA6egm/wMxEEFiiFQmOKElzy0QxL1z\ngBGX8n74lz9OlFqMcoOlW4xYb4Cbrn+Wvclgd74txbinbG/xDTLrN+x1ujnp\nNW93dI38r5bviBf2jkR50R5rHachrPcl/ESrglUsAxOh1YmpMtyuTF2upbEe\n/iFi6s2MSw01FjpKW9SZ+z30dcUqw+6gjO4XTa58PVcBV4dEZ9nB8fg/1Xre\nBoSryWBppu7Cm1O1+14Mh9q1coXqfw/vcBpnZlp7SDJPWA3VT6fU3SfATvy1\njKqK\r\n=CsbH\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEX/SxlhrUtHoZc8EnUMz/vTzTYQ5gJNaAFUl+PTHttVAiAtxRfhX7wVsBw4MDG4zfzFwPu2iBiNLOZkyDUJ8oXAPQ=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "ink.he",
+            "email": "845134585@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "ink.he",
+        "email": "845134585@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1g6table_0.1.0_1580714606767_0.5691161252941088"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,55 @@
+{
+    "name": "1234-lib",
+    "version": "0.0.1",
+    "peerDependencies": {
+        "@angular/common": "^7.2.0",
+        "@angular/core": "^7.2.0"
+    },
+    "main": "bundles/ex-lib.umd.js",
+    "module": "fesm5/ex-lib.js",
+    "es2015": "fesm2015/ex-lib.js",
+    "esm5": "esm5/ex-lib.js",
+    "esm2015": "esm2015/ex-lib.js",
+    "fesm5": "fesm5/ex-lib.js",
+    "fesm2015": "fesm2015/ex-lib.js",
+    "typings": "ex-lib.d.ts",
+    "metadata": "ex-lib.metadata.json",
+    "sideEffects": false,
+    "dependencies": {
+        "tslib": "^1.9.0"
+    },
+    "description": "This library was generated with [Angular CLI](https://github.com/angular/angular-cli) version 7.2.0.",
+    "_id": "1234-lib@0.0.1",
+    "_nodeVersion": "12.1.0",
+    "_npmVersion": "6.9.0",
+    "dist": {
+        "integrity": "sha512-Cq702wjZ3T2cdAZGlwXqSLYNtqOLLdMOxFD6pzVLTLD0jMT9LdTUbLyN7nY9vg7XXZTs8MD51BlDDKB812b3Ig==",
+        "shasum": "1832a4186e955a8c063709b3cc2c8631312eabcc",
+        "tarball": "https://registry.npmjs.org/1234-lib/-/1234-lib-0.0.1.tgz",
+        "fileCount": 26,
+        "unpackedSize": 28672,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJc52OoCRA9TVsSAnZWagAA8gMP/3xplbF+zVSlE08f7bWG\n5CSgz7S6aiZ1fEtP76mK2qW1t04IbciBZjP+5Uz3WyACOZQjJcrdVEeSQZAK\n9XUodOOCAuHSUKXRJEFMFiFDyt1y+Qfay2cbK5MLiilXOxJdte45SZWLJ9vE\na6Ew3rI7VwU0o2w8XfuSGrP77LCqNjN92iLTE0XeVe3cholytVrgGKNP4yFP\ndnZGqEDcLrM4aKQddjXtx+f49Ee0oib8FgSy2h4WHJ+Vvi6/95+D7nWZ5Z8S\nb5DCzxKuHEi9Ho4JMnWTMep9cQQGNsCga2e5RrnxUkivIssynpuPTmfRBBMK\nz0Xy7RwMo0Jo36aS7cGnyUAmfXB13adW1B7oepTur1pan6ivCI/FxFNRF0xb\nCfJicBZbHnQ6kYxDWzaF+kg6l7IByaPAUhHeXps9MGneWuYcu99gRjD1IFYh\nmw2/BYnaQWBfUf6C47B+wuDbArnBY0aeZlCkDbyWOpuBn3WBTnrIyd1KmCPr\nBoi/k5K9I27i/tNxGEcBiWCvEBCBqO6D5wfEB71tBVZPg4HzDUnY0+OTTlwM\n8UDgCZzVsF1iP+Evgs82liA4zxM2HesBt5koK/qanI8CuOwJcYwIVdrcEAfz\n6j65t2+bMPjp3EA/28K1dPhk1fxwQf2+Ed+zw7bR1bKCNFH9z77Z+c4LLArz\naHwV\r\n=AeWF\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCeCkNq9aUDpV8sKERswA/RAnL3L7dsDwAPOTLg+To3PgIhANSfwrYW0CtgZVVRzv2LLmXNWvhmVbOh154BQb0/L0CD"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "mnhat.truong",
+            "email": "nhatcobap1234@gmail.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "mnhat.truong",
+        "email": "nhatcobap1234@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1234-lib_0.0.1_1558668199354_0.8059291995962179"
+    },
+    "_hasShrinkwrap": false
+}

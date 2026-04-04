@@ -1,0 +1,44 @@
+{
+    "name": "1608aylb",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1608aylb@1.0.0",
+    "_npmVersion": "6.2.0",
+    "_nodeVersion": "10.8.0",
+    "_npmUser": {
+        "name": "ylb0212",
+        "email": "1150507825@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-XV7EO7S4MxF/fyrOeHdrBB42i0Pol/QhXYzBQRIwLZP5cCBt1VNkr4wGad3Rf5XIzkzswpoxDSGoeLP2efQbcw==",
+        "shasum": "6867d9ff8e8e4e104a4aa72b2e2aa3bbf7ef784f",
+        "tarball": "https://registry.npmjs.org/1608aylb/-/1608aylb-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 745,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJbuWdICRA9TVsSAnZWagAAlM8P/iyAv9VTiNya/tycSE6t\nBBxyxeanaYeRfLCw8zM4f5b/dDgly6KVkmLbfZaeZEQpbeemxQdsKWgiP2kv\nxDL8cfUKlHuqjVz5kNE3M8pDqpzOkNbanawsqsyi4NJzr31h9z7MMPfmbHqH\nyTr9eahvlL3tBIb64YpVaNYp4Jt5KEFpNSRg0TNNAdY02nEJQgOqBJpeFxVx\nh1oW9Y8hEa5xsUInTv0BIA4izIMrvmoWARwDaW3w/sC/wMUjj2jObTJNe2Ct\n5pXmkekGyqbqlEFVHkrLC9pRyzZpsfGHkO4qM0xwxQZ3H6sgM6uUZ3IEhkba\ngD6YHiZV9PtvzkNq0qRVRm9nYmttgRSzky/JdntVOBretVL8+ZuwDUEJraR0\n0RxjF4o2P7iDtgbz5uap8PM65tkKqrjBnKFYf5oSE10OcVEngsxi8c7JLLDe\nmX7m+w5MImsLoXrSpIsJq0vKw/f6mdOCh9x0mM6pME+0Q7E5XXCzgaIZ3Vhz\n0nBeIMFlquMPOzFEz7cAXRy+DkX+LPAF3JxNAdo5/EW80UYlQGkG0Tc1MtVf\nbOSJBjGOkOXzkvGoR4rqWx56SPP0n+3blPvZaD4MtHjotUHhD1SkEm8MypzR\nWG8eTfckI5+rcZdhvKQHxseixJ/inBfCJh5fgy5Kwm/CyVRMDJd9RChAJoTV\nwA3j\r\n=yCMn\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIAqw8m4IivKA84fvCMfEv0bzFBrKXtEL3y/MGaxDMV5AAiEA8elYHQe0hM5JCq6NjN38Zkv1gB9nh/Wn+UBL3a09uOc="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "ylb0212",
+            "email": "1150507825@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1608aylb_1.0.0_1538877255502_0.8928040551505223"
+    },
+    "_hasShrinkwrap": false
+}

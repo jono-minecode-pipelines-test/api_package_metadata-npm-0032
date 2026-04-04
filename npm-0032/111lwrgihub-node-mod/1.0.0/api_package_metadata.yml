@@ -1,0 +1,46 @@
+{
+    "name": "111lwrgihub-node-mod",
+    "version": "1.0.0",
+    "description": "this is a module ",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "Logan Reynolds"
+    },
+    "license": "ISC",
+    "_id": "111lwrgihub-node-mod@1.0.0",
+    "_nodeVersion": "14.16.0",
+    "_npmVersion": "6.14.11",
+    "dist": {
+        "integrity": "sha512-cqFH8OHBChBG1EVmk4WC+koEKUOFbl0htqbkhdhvKYRAyoDDUhX74KWQS0FPGE5eiYGiZI8pgrZI1/HMZoAMTw==",
+        "shasum": "7a0c7ae7294cfa347dc2c158408d964ad8ee5748",
+        "tarball": "https://registry.npmjs.org/111lwrgihub-node-mod/-/111lwrgihub-node-mod-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 340,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgmboqCRA9TVsSAnZWagAAuOMP/1hNhAAryIDSq33qKXc+\nk1ncU3PDiKAoqKURG02t9dIhMj7BQSIDYXX5UBL0T8X0Y7FaC6dTZUwSsf3z\nXAFUchLuR+4pxjf5ZCjRpzYw5kOu05I5wbPmDUsgeVlt+EO4jAhZm5IaWy6H\nYyxIViZN6/DmLdixT85fYAlZ3vksARJtzk0FXm6m/NY2N6OrCxmNOPvAW/Hj\n3b6OSz4qe7jAgaF0i8jyoaxQaXmwa9/DjvjGkWJv1UyobAlU11gvfyhIkqS4\nAMDWny/zmQQyiGBVI5tL0XBWWt3uKTNhdYJ9L2GkbGcMaUHVgfcgHysaxr4q\ngrfWOlfspHA5faqULk3f+HatIDDe/OT25d5m4sQDGOOQgCUxyA8Qm8OjEFb1\nXPH/E0GP9U/8IhR2taQ3JrZa0BwxPi7olKIyqcGHzaOig3Ug+4iQ5E7/XB6L\nexKriWHZhvsEKwT+hQLWiD4CGfHFiICtnmK1ldTDxijTZvA272r2iSZrjhG2\ny/QFRki26jCEnsjUmK5IROY0cZKmzAa7mon8RvfSU320PrMkTTkCXbxavHA0\nQzLl6cqvQVbJ7Zc3faOnA1JupGI1efQ3Wd1Ju4vjiTzcc/8Eg0KvZjqAILDa\nRltSjFsskG44LwuR9mUnmCrvMDF/BNr2jZGTVgYjnWy1mnEiUnI8o0jpCFuM\npIJ3\r\n=8veZ\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCvPWrOAccmeYg/JRn7ABvq3MplRa667QMjyJpj6QeECQIhAPNCNn184hwH7UzBxz6/uoAEVaa7/sj1L55m7MsBu5IG"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "lwrgithub",
+        "email": "emailtime78@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "lwrgithub",
+            "email": "emailtime78@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/111lwrgihub-node-mod_1.0.0_1620687401989_0.11517200182321474"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,40 @@
+{
+    "name": "1kb-anchor-scroll",
+    "version": "1.0.0",
+    "description": "1kb anchor scroll from https://github.com/bendc/anchor-scroll",
+    "author": {
+        "name": "bendc"
+    },
+    "license": "MIT",
+    "_id": "1kb-anchor-scroll@1.0.0",
+    "scripts": {},
+    "_shasum": "605ef78316a32a33678001a40aeb926ea9ab0f52",
+    "_from": ".",
+    "_npmVersion": "4.0.5",
+    "_nodeVersion": "7.4.0",
+    "_npmUser": {
+        "name": "melvingruesbeck",
+        "email": "mgruesbeck@gmail.com"
+    },
+    "dist": {
+        "shasum": "605ef78316a32a33678001a40aeb926ea9ab0f52",
+        "tarball": "https://registry.npmjs.org/1kb-anchor-scroll/-/1kb-anchor-scroll-1.0.0.tgz",
+        "integrity": "sha512-PPspVdXObahQX9F6M3zQNXsegfTbM2wGZbYZ4uI+soUdzFh2WJZmO8SB/MyADabGJMdKfFUPE9I7wNZQq/vqWQ==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBbfqMQUGXHqpUBdbfT6CTwr2gxaB4uDzVZRbEUS7OZdAiByIbp/u7rOLVPb7rfSJuxQWFFBMBuEYDgqPIiI4h3BVw=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "melvingruesbeck",
+            "email": "mgruesbeck@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-12-west.internal.npmjs.com",
+        "tmp": "tmp/1kb-anchor-scroll-1.0.0.tgz_1487225044810_0.4163491565268487"
+    }
+}

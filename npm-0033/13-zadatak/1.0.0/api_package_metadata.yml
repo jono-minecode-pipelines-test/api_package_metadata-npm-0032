@@ -1,0 +1,48 @@
+{
+    "name": "13-zadatak",
+    "version": "1.0.0",
+    "description": "Zadatak",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "Zadatak"
+    ],
+    "author": {
+        "name": "mile1998"
+    },
+    "license": "ISC",
+    "_id": "13-zadatak@1.0.0",
+    "_nodeVersion": "22.14.0",
+    "_npmVersion": "10.2.5",
+    "dist": {
+        "integrity": "sha512-hKm8UOjRPSRBT4fn/fL/5XJdUCSxp6AzncLAA7fMs5czd98n/5OduEzcr2ObGSiG8duFKeHGcUZzyo31BsPT1w==",
+        "shasum": "09768251e586c678bee7b597210f574215d3f466",
+        "tarball": "https://registry.npmjs.org/13-zadatak/-/13-zadatak-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 425,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIQC1FL4uQNUZ3o984lZEbtsxLSF+PKOPpLcUEIenIxP5igIgTjbiJaDmPWLP7AV3oP4oASEGxWq4tRr4k940FCZY3Y4="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "mile1998",
+        "email": "antoniomikolic1998@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "mile1998",
+            "email": "antoniomikolic1998@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/13-zadatak_1.0.0_1746728678589_0.17296203293779855"
+    },
+    "_hasShrinkwrap": false
+}

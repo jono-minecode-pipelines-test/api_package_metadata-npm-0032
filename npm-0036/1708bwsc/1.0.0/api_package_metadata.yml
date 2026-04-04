@@ -1,0 +1,44 @@
+{
+    "name": "1708bwsc",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1708bwsc@1.0.0",
+    "_nodeVersion": "10.16.3",
+    "_npmVersion": "6.9.0",
+    "dist": {
+        "integrity": "sha512-ffUD2AROMUybVf+IfhDnShoIMmNx6NWyHc0Ph/L9oTU38YPARsZ5nRYhQXntbtM4569aauQU+gmI1NwdoPEQTg==",
+        "shasum": "d4baf490759e9bddf794d5ffe64fd7a2e31163da",
+        "tarball": "https://registry.npmjs.org/1708bwsc/-/1708bwsc-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 246,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJeT0g1CRA9TVsSAnZWagAAPvcP/1LVxRRfmU//C4N44d0s\nCzTsrVdiKBT/9VzxNRRXuxlYtb79nw5OQcWAMnCtfPF20HgKOQrn2AN4o/xy\nmCLLxMZUtbZR/Oky+FiAB9nNAcxo2GRyPbyq62q56Y2GrdevPRVOgrkmR1Xj\n+bKHwJbdOwlxZPXvc60Tfc5FHW43AzgiBj4QGloLX1thoIce1n8BeEXssvC/\nICJEBssAt0itWDg/10jAMI3nvGHU/ErJXuSAQwY43j2p7nrudFIaigFwrZb6\nseTYCl5VaVmCmvsWKhdnXYLiA/8TXBL1TOAgl9FtQz+9gf8Ouedt+zmw+k9R\n1MhFq34XErGAsj3kd+sA8XtIBR3qfEBfdFNBtR3TtZOy0Nmgpu7/lOMLsKrd\nnJePFP16vNrA/BNMw/hCrA8bPpVA00OpHxvUog8Y4DQmQfZwAjo828IyCnqp\neFLZrsMQkgutMTdptuv57PN3oBo//fJiA0CaVJpYthPSRZ6pStABpmKt8WId\naUre2psRUl/LYHKePAe3z67yTMhPPWGH/ZiF4oP04shc3klC8tvMZIkbfcx1\nPIUMqIn97G9CNjXI4vnlmcQMqyPLuE2kZQnJCErrt0+n+gKw0ddw/pNtmi0a\nsBk3IcShOtnKUOE7wLMKc9ig0P+QJfzK38xmch8qhB6MOfWPJ3/d3ZpyCNlw\nzLUm\r\n=ZdG1\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCICSn1Vw2uD6MhyX1yk3LZW2xas/yUTVrnbTSIwigkn18AiEAxqyZNJgmhjTPmGBRAOZ5XzbGaNIYInc92cqyc386+dc="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "wangshichang1",
+            "email": "369853378@qq.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "wangshichang1",
+        "email": "369853378@qq.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1708bwsc_1.0.0_1582254132672_0.5991782165143942"
+    },
+    "_hasShrinkwrap": false
+}

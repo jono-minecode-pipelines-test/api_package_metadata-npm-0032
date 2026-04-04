@@ -1,0 +1,44 @@
+{
+    "name": "1606fajax",
+    "version": "1.0.0",
+    "description": "",
+    "main": "ajax.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1606fajax@1.0.0",
+    "_npmVersion": "6.1.0",
+    "_nodeVersion": "10.5.0",
+    "_npmUser": {
+        "name": "cgy1605",
+        "email": "510301951@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-OB60y0PzMNAANW7WoKnx7APon9GK75rcFWLDgNjsVzRqCcMX02Ob/gKlDwzEAk/GUB5jzrbG1dQHf4vcTltyHg==",
+        "shasum": "06174dd47cf2cf508d4f3cd2d2baad1dfbb40408",
+        "tarball": "https://registry.npmjs.org/1606fajax/-/1606fajax-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 1527,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJbjJBWCRA9TVsSAnZWagAAp7sP/0/EEuH0saDk3UgPPTpS\nDO/DqZyXIvl/UK+JIuG8PqsWXHM8UhNVmVJTV25hFeltMdzd4lKAswa/0GLr\neVqzfgYCdMZLNj3uNsEARs89gSf4mUkq3yhmcR587/BltciY7KG7Njd2JdGa\nMIC5G0zmlG2XDR+ovB3fVDqA9jKzbws30VDvHjYIXZlRg+hMgl6SE+0wPTod\nLvXjd4km8li2e8jsoSaYzntVE8t12XVsXUx3py6+ea9xJxKhU3iZ3Nd5JhuB\nvH8V4OUdarXI6qAN4k5fcmD6aKdYH8wf2YgIZuSXbxzOYGduZN+ocsJDDMb3\nQTKBpcalFLIxo3xR8aWfwncNoPFE4xtmr9AcG94P0NeIJ91jZl0Jts0GYFeX\nH2lhLJjH73756syXijHSQ790GxG+oToRhxink+Buayvesr3UmguyCZ7htQ0x\nl0QCFEkepqKJGzDacNEUOGLkoNg1GR0DQc+hObu1RScRLcK2IN3P+6xgnnIS\nOMWnJ5dxEz1OuyJCiD7uDtgcE/NV/gErHIqoLNB4OIiCxT0oboVOdNjRBO0R\nGTiSF40uU7EQu7gPSBYhh8PJ9MsFRsBFzBZbbYSdG+wKhtJJZenGRY4m2y1K\nTG9oYfzlHqS5G4rpceGQVdTgnbhfjjko4f5+UrLDoKNYaQP2GTcGZKMGKmCb\naSW6\r\n=om9n\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQC+DiIz8YMWv5CQtTl2Zb8kVd1WYHQg0qkhCt+50enKYQIhALRqj+FXB+OaxsST6B756vmLihdfVVvRQqIXSZdVGXoW"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "cgy1605",
+            "email": "510301951@qq.com"
+        }
+    ],
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1606fajax_1.0.0_1535938645898_0.9542076334185909"
+    },
+    "_hasShrinkwrap": false
+}

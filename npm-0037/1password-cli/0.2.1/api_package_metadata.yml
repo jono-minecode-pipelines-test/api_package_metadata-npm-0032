@@ -1,0 +1,40 @@
+{
+    "name": "1password-cli",
+    "version": "0.2.1",
+    "description": "1Password CLI",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "gitHead": "d7d544665ed2bab78e602c77beffcd59f63dd35d",
+    "_id": "1password-cli@0.2.1",
+    "_npmVersion": "5.3.0",
+    "_nodeVersion": "8.2.1",
+    "_npmUser": {
+        "name": "abdennour",
+        "email": "abdennour@rathath-it.com"
+    },
+    "dist": {
+        "integrity": "sha512-QbMOSwST2iAi5zfzCfYy3aBIaiGREyGfEb8MMqUNwWsdBfoRaxYE4Fz38MoKkwLCIXkAqR5ldcoKAzHzDvllVQ==",
+        "shasum": "5b3e59791009c066ad7656562d6fef1760c14276",
+        "tarball": "https://registry.npmjs.org/1password-cli/-/1password-cli-0.2.1.tgz",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEO5KucatSKawgNMYJXsJSZBnWi8LghNV+8ejeuy6cwNAiBLJW6u4PCjwXGo5+7JLlxzpxLX8kCfzIshB7/8SK1UmA=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "abdennour",
+            "email": "abdennour@rathath-it.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1password-cli-0.2.1.tgz_1517419987347_0.6308160552289337"
+    }
+}
