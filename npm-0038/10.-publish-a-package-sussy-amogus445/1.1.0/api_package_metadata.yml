@@ -1,0 +1,45 @@
+{
+    "name": "10.-publish-a-package-sussy-amogus445",
+    "version": "1.1.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "10.-publish-a-package-sussy-amogus445@1.1.0",
+    "_nodeVersion": "16.8.0",
+    "_npmVersion": "7.21.0",
+    "dist": {
+        "integrity": "sha512-n4xyaS0hZRpuuxRveSrUEuLfo8AXDDYplg1o+8ourEEWKO5raj93HDI4hZ9017V68Ur7sA0pzhQhc/PPSR2u+g==",
+        "shasum": "f61ff781a3eafb717001db87c78d8ce3c168e306",
+        "tarball": "https://registry.npmjs.org/10.-publish-a-package-sussy-amogus445/-/10.-publish-a-package-sussy-amogus445-1.1.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 1099,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhueNuCRA9TVsSAnZWagAAZ7gP/2Enz+XDE5hwgzOXNM9d\n6amMG/YOk9heYxfTaVSOu4Eh5aREJpq3bmpqweJCECFO8aviKjOp5KSSgxwU\nbj2f7lvafUydo587P7cC2ur1O6FRaKXfac+h5AZHhiLRjlrce++TcPAG4N1R\nsHTboCNsH3scDUWg48O7NQIdt040Ubdl8Rj3HOkeL+SnU+q2qlEBv8R+FEbw\now4WvTUsNzkV+P82cFczzxQh1jTfRHHBqL4rdYHarGF0I5Ufos/tZaYFQjZU\nCoNXkd91jwThVZG1MnJT8yQ0f0jhYhFgJSLwHQE0hsdqX1nt+HopHT0UPnzL\nXgGiTwaa/ymB8Rlo4QcMozivcr7/+sXx4dyZ7h2d+BuR7oA6cNkPtzVMJraW\nsUfHQxX5gJKRZ5DFdTakAHbLSb8xiL4+FAx2Z1TUH4XkwEW+TdGJkIdevxab\ndu+DdxvVboP9LPr3WUPz86FJtFwl6LNc6LHgdEdz/qTClptyZVogGa5nzhz4\nmKNOEZUvNZzYO9Dv/6IvRxrDkr72xqVH/D/BVhe6YuxC8v0kUjwqLIYNdO1I\nsqpxOyZssmRkuvmLvB74PcI7ZG089G0KCbgyT7qLOjFRf6qZxrWmbzWw3iyq\nBrwMU0LkEo8zy4zfGUtSg4cMqS7EXbpT7eOQhGOkpTHzP/jDb9QsJJCQUUXd\nDMFB\r\n=aZqg\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQC7uwv1GUe69GWN5n7s0HgY6WZqMNVd8XspdH/9t3cPtQIhAIJY8egPXA9mDUNHyePS5kSe/DjcaO52GlWbylvKSLnI"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "diemooder",
+        "email": "universeltd0@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "diemooder",
+            "email": "universeltd0@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10.-publish-a-package-sussy-amogus445_1.1.0_1632834444650_0.1366474235384394"
+    },
+    "_hasShrinkwrap": false
+}

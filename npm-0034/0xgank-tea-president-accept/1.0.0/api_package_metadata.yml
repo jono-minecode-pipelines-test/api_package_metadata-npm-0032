@@ -1,0 +1,47 @@
+{
+    "name": "0xgank-tea-president-accept",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "tea-helper": "^1.2.5",
+        "tea-rug": "^1.0.0"
+    },
+    "_id": "0xgank-tea-president-accept@1.0.0",
+    "_nodeVersion": "20.12.2",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-ct4IYClZVLIDHAqivsnCK0ANxYHpbTdSLDFa1v/PfwodyGW1yX3RP+CVCKt0Mqhfbgkew5fX4Oxiwhfn4odRDQ==",
+        "shasum": "cf41451ecc5c823c9efaebffb66c7e18ef74782e",
+        "tarball": "https://registry.npmjs.org/0xgank-tea-president-accept/-/0xgank-tea-president-accept-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 671,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHXPUSjEX7dKNg6J4gnAGy7w1yApgN+xKB5FPTKJ14fcAiAof+Tb0/sG5b5Chy5/7VSBfTDRFdUb39wtVUt/vaCW1A=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "tukangngising",
+        "email": "pengisianlita@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "tukangngising",
+            "email": "pengisianlita@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0xgank-tea-president-accept_1.0.0_1714641273564_0.35495401521263403"
+    },
+    "_hasShrinkwrap": false
+}

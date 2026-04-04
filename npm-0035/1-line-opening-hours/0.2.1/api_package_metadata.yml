@@ -1,0 +1,72 @@
+{
+    "name": "1-line-opening-hours",
+    "version": "0.2.1",
+    "description": "Simple parser for OpenStreetMap `opening_hours`",
+    "main": "lib/openingHours.js",
+    "scripts": {
+        "test": "yon jest",
+        "build": "tsc -p .",
+        "prepublish": "rm -rf ./lib && yon build"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/snowpact/1-line-opening-hours.git"
+    },
+    "keywords": [
+        "opening_hours",
+        "osm",
+        "openstreetmap",
+        "timetable"
+    ],
+    "author": {
+        "name": "SnowPact"
+    },
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/snowpact/1-line-opening-hours/issues"
+    },
+    "homepage": "https://github.com/snowpact/1-line-opening-hours#readme",
+    "devDependencies": {
+        "@types/jest": "^26.0.22",
+        "@types/node": "^14.14.37",
+        "jest": "^26.6.3",
+        "prettier": "^2.2.1",
+        "ts-jest": "^26.5.4",
+        "typescript": "^3.3.4000",
+        "yarn-or-npm": "^3.0.1"
+    },
+    "gitHead": "819c2adc5e57dc834ebf877a630c3fd636d1f97c",
+    "_id": "1-line-opening-hours@0.2.1",
+    "_nodeVersion": "12.10.0",
+    "_npmVersion": "6.10.3",
+    "dist": {
+        "integrity": "sha512-RUH8oSic3LEdfHpwLYH26SjYcYV4twh88tp9/Fvk0UyxjwKYbH+Z/go0fIQ16+FcQ2crT1ICwhlZtgnAHnpwIQ==",
+        "shasum": "59ca9ff8e2a7091c276053712e6c11cebfe8e4bb",
+        "tarball": "https://registry.npmjs.org/1-line-opening-hours/-/1-line-opening-hours-0.2.1.tgz",
+        "fileCount": 6,
+        "unpackedSize": 22681,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgfawACRA9TVsSAnZWagAAAC4P/in0qaysH30BDV1ng9Re\n1Xx8ejvQlheGZkQb/59MaEtqtzPR4OGu0hAh2aUdYh7zx0lI37OW/Bmd4GBW\n+SLEY23U3pr8/X2/pthh52BZUbNoIc64hbANFiTGikFyJOw7h1D8Pjs44L1c\nyI8zrz1eg5h6z69S5VQtuD8MDvhMCTJIEEv6mCgBUNpnuQV9IQySoJcpcQcY\nqSB5IYX+9HrGxkrNeJ1F72JUOt8JdsXDymjdtF8WK68B50BDbsSIsdU3ucbz\n2aExsLBepE5JVLlkY2otGLXRbchxf3oYBSRwE2B4TuyYZWV99OsQEDwQYAeC\nO9CuUFnaWMkNYgmTMeLlbL02GHbHgr0uhPUvNM0+yCyiqd+5Yd4RkfhksR15\nGubQusDKzoCGWlGl28chUUbGEY1L5KWJwaF9sJDX0N7XnX++jZcWHadGfnOu\nCiAsL2nB2yJQKRctn2uB9ED0bisij51TyZjIkUClVY6Ri0tczmHfBdEFNdET\nl3tS8rSvzePQRGpbO7DvndwuEyLDvPKJh/wFMHGzXpSG6t9J+MX3fti9QCwq\nC03ek6tTR349gS+bqHNe/T9Ed8OCBMthqsUvANHjAiXHFJ+H7BHk28wOiKXl\nS6qcnJb1dE4mNRyEMB36+XvM+U0MaW0DF8jLoCNpM2h+Rfy6d2sZSVOtr2XB\n2J3+\r\n=GRYh\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBCSjBEZf9n/29ECh2hfnoGPRB5MHlumtilidMI9qfqCAiBfs2RbyvjGVZAK/yXSLGkHQdnaK8yG51/YQYsi/T2KnQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "fr073n",
+        "email": "murat.avci95@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "fr073n",
+            "email": "murat.avci95@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1-line-opening-hours_0.2.1_1618848767788_0.33216269341237425"
+    },
+    "_hasShrinkwrap": false
+}

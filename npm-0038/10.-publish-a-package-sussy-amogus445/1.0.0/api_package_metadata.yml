@@ -1,0 +1,44 @@
+{
+    "name": "10.-publish-a-package-sussy-amogus445",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "10.-publish-a-package-sussy-amogus445@1.0.0",
+    "_nodeVersion": "16.8.0",
+    "_npmVersion": "7.21.0",
+    "dist": {
+        "integrity": "sha512-vSqpAclo3uun2+9y01RuGAvxK7mtVBoYOFXV47Ww7mK4MTaNRoL3pRbs5IHaMK6j+nyoKlkx4rAmwpvLnX3KRQ==",
+        "shasum": "a01c0982dc8b6fa5c10bd907b98936aa53506e01",
+        "tarball": "https://registry.npmjs.org/10.-publish-a-package-sussy-amogus445/-/10.-publish-a-package-sussy-amogus445-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 308,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIDSoPL+BOiiNoSgx9sy4fwto2Qx36wCf9eP0Dm7uHC/nAiEAjc1qB5U/VFZfcNsMYoWVm2AbAUMnrZwdAbpHR71iEpU="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "diemooder",
+        "email": "universeltd0@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "diemooder",
+            "email": "universeltd0@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10.-publish-a-package-sussy-amogus445_1.0.0_1632833918901_0.5341971509214534"
+    },
+    "_hasShrinkwrap": false
+}

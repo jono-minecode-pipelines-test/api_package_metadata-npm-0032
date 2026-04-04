@@ -1,0 +1,66 @@
+{
+    "name": "0w",
+    "version": "1.0.0",
+    "description": "fanshichao QQ:1829106",
+    "homepage": "https:www.adder.wang",
+    "main": "index.js",
+    "bin": {
+        "unn": "cli.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "npm",
+        "names",
+        "unused",
+        "find"
+    ],
+    "author": {
+        "name": "FSC"
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "git://github.com/npm/npm.git"
+    },
+    "dependencies": {
+        "axios": "^0.20.0"
+    },
+    "bugs": {
+        "url": "https://github.com/npm/npm/issues"
+    },
+    "_id": "0w@1.0.0",
+    "_nodeVersion": "14.13.1",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-jEol2Uu3c8Ou6Bbq8jtsVVF9vT13MBjOKJzbGAlyaL5tY7lpmPuL+WpWsgSNO6zmfpyTG6H8c5W/vLaEZ60GEw==",
+        "shasum": "b4fbdd81dc8ca63b8c28bc0f83a025e2c2239efa",
+        "tarball": "https://registry.npmjs.org/0w/-/0w-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 478,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfi/wuCRA9TVsSAnZWagAApugP/RGDej97KpWIUFamA6hl\nX6exiCm45lnSGIGj1DfYb3TAxO17ZTNW1whZW+lOBt1Oaz4O0+Pgy/22OgIn\nQN9Ot+zsupX+b+BePfp3NlsOcWcExNazsKCGUG0RMGXfgMyBbIwTe1hzm3Na\nyTDsn1+c61Am4mG1vZlejkBIJgFgdUeQdTZ5QY+XOWgIoDypZPZPQ2XoN3ZZ\ni0MZBxZ2Op2hv6jfDljM29+h/OJwQjzMjD8OZ8nnugZWl41ny0VspcfvE+jV\nFU7QrUrcIUGKs69fUzEx4pkQN1Ml58duQv4WADYBuHhPVyND8ShrbwjEVGn4\nb+Pg83m7ma2tHe+P4pxcJBtbmALXUhG2+PpdJFkrwydsW6eJiARGp+slwMBR\nFly4hs87XEJFvpGYikilcIlqrchtHDkRnWGciJ1CvZpZgaOxQCkBxLugfd+v\nK6z2Izp3f/I7U7tGrKJhagez1j2Bx7jXwgpw/ZMAK9uqg2QkFHn8COPMR3ME\nKvYBXJYRh4DxILshg5L4ijIRvgtbUBfwMDnYKlXvUkNk1bHhorppXtFRBPpO\ntLiq67rOwGpHKHKU65IvmR7GcfgX+VszAPk9ICXtsVeKNPZuQTfEN0Wt0bcR\nCZcubYOcIxmAXRS/mhIiE8AsFQMJ5T1tD8JxIgqsCTviGAA3Uxqy4kf63F20\nB3iq\r\n=3LjX\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCHOwG6/0adFYyf8XpziVDxVrntJ1Vz2MzYuPuMfOxNFQIhAODbT4hLv9/9XP5PJ52764nG6b81kD7eDzZZUnFOFn+p"
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "fssccf",
+            "email": "xej@outlook.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "fssccf",
+        "email": "xej@outlook.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0w_1.0.0_1603009581980_0.9986351325708829"
+    },
+    "_hasShrinkwrap": false
+}

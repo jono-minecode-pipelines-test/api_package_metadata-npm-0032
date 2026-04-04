@@ -1,0 +1,75 @@
+{
+    "_from": "0602vanya",
+    "_id": "0602vanya@1.0.0",
+    "_inBundle": false,
+    "_integrity": "sha512-QYAf2VIHPH1kk/tQCPErVQSbwxqvVeVczQvjcJ3CKyG+vUnvUho/gALNegeO9tIm5hPWAB9yKHTAz+CJhYDulA==",
+    "_location": "/0602vanya",
+    "_phantomChildren": {},
+    "_requested": {
+        "type": "tag",
+        "registry": true,
+        "raw": "0602vanya",
+        "name": "0602vanya",
+        "escapedName": "0602vanya",
+        "rawSpec": "",
+        "saveSpec": null,
+        "fetchSpec": "latest"
+    },
+    "_requiredBy": [
+        "#USER",
+        "/"
+    ],
+    "_resolved": "https://registry.npmjs.org/0602vanya/-/0602vanya-1.0.0.tgz",
+    "_shasum": "4beac2d263550084adb8fd100baeb951f0da80cc",
+    "_spec": "0602vanya",
+    "_where": "D:\\\u041b\u0430\u0431\u043e\u0440\u0430\u0442\u043e\u0440\u043d\u044b\u0435 \u0440\u0430\u0431\u043e\u0442\u044b\\\u0413\u043e\u0442\u043e\u0432\u044b\u0435 \u043b\u0430\u0431\u044b\\Lab6",
+    "author": {
+        "name": "Rom4ig"
+    },
+    "bundleDependencies": false,
+    "dependencies": {
+        "nodemailer": "^6.3.1",
+        "sendmail": "^1.6.1"
+    },
+    "deprecated": false,
+    "description": "6 lab NODE JS",
+    "license": "ISC",
+    "main": "m06-03.js",
+    "name": "0602vanya",
+    "scripts": {
+        "test": "send"
+    },
+    "version": "1.0.0",
+    "_nodeVersion": "10.16.3",
+    "_npmVersion": "6.9.0",
+    "dist": {
+        "integrity": "sha512-AQWCwUwnjlPRlvgC4fIZBPPWVAXw7GFZfERzFL40S0lGVfsgmV+793zJTJR1IyfOC6iXH9URK3TdicYqeY3e4w==",
+        "shasum": "cdd0a110aa48c7d4e48fad3c13fcb82a6ad502a1",
+        "tarball": "https://registry.npmjs.org/0602vanya/-/0602vanya-1.0.0.tgz",
+        "fileCount": 6,
+        "unpackedSize": 45888,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.4\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJdvVPZCRA9TVsSAnZWagAAMHcQAJlY1yJHGMr9QYojGj7x\nEYDLSYuvNXze4BDj3KKINCIhF5jxNn9Lubk8tSPxgXSBNT0LdfW5J82DECWY\nu7ks6tkTG/u/uhQn3xJO2pL1FczluX66bg3lgLDFrGwqHgleXzEoA+65s3Ix\n+lufTC/QxSk21YM3F9c0GtxQPwx0YGU1ePT+v37dbbSLQ1ynXlyV/6vladq3\neR7tRKMzHvwAHVWwY1wtqP9UQQVEPCbBJgk2ZyzIhzCL/tlm637TyLuOzyEN\n3/0yYhkT6aqt5UDP7xvNogm6d1acs7RR0CjcNs1AhRFaBPljm/lv2871sQPV\nJJvC8O185BxND6rMAwJjg2uiQJg2yvmdrJ/dSzusNnjhr9yzBkMu04a2leOK\nbsVINCMneUIYG+hsKRTL16It1/kDP9Iv1bfigsHWzQgeDgaRX3ewuhsC/YLE\nEXpQDA4lHtECIyDkKDEL2uAOQPzLPhjd8siL3Z61Q75zv5JzrqlyUyrCG3dd\nQT2fFqronR4pzEzOBDTrSmr8pFI1toIbwHSO0EJWQNQ1lGmmcyWC1pg6Z0jS\nBCVrQWu5LIYaAXAq5ccsyEXjO3E1Ly+0UmQ9GuXMNuIe0pqP3/zO39zBkiRl\nIFsXnBdRLP44J0cnDld/X9po3/y354Bd17TWBdLDs3MHOxHVDUcctBbw4rxC\n8axp\r\n=73XB\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDi9fpM5HsGYtnPDlhbIpCKflBPkobsECoaKHl9tiep0AIgBvjRceida+MK+j6lfXNWy9082C+JI8/CKJWIv4VJQds="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "vanya32",
+            "email": "xerogo6033@7dmail.com"
+        }
+    ],
+    "_npmUser": {
+        "name": "vanya32",
+        "email": "xerogo6033@7dmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0602vanya_1.0.0_1572688856919_0.39675897920993863"
+    },
+    "_hasShrinkwrap": false
+}

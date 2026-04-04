@@ -1,0 +1,43 @@
+{
+    "name": "06-cosum1",
+    "version": "1.0.0",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "06-cosum1@1.0.0",
+    "_nodeVersion": "22.15.0",
+    "_npmVersion": "10.9.2",
+    "dist": {
+        "integrity": "sha512-hyjFW7BJO5TVrfips3CLNTAJ5+BK+fWUqx+t3pwj2HxWXKs7H490RWeSIAq36o4TnALgcx/C5dSyz2H2FoxFQg==",
+        "shasum": "88013e08bf417c32177921add3cfc9581edcee2a",
+        "tarball": "https://registry.npmjs.org/06-cosum1/-/06-cosum1-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 468,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEQCIDzoxYSu9tNGrp+jsTxk/AUcFvTe8nKbqw4TepMQb7k1AiAu5rGuAW1w8RM1bhmMF/VRqI3HIUPk9OITIqfJ+0tFsQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "muyi666",
+        "email": "2096783605@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "muyi666",
+            "email": "2096783605@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/06-cosum1_1.0.0_1747378671866_0.3366423994008514"
+    },
+    "_hasShrinkwrap": false
+}
